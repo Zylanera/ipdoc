@@ -50,6 +50,8 @@ ipdoc/
 npm install
 ```
 
+The ips.json file will be generated automaticly.
+
 ## Running the Application
 
 ```bash
