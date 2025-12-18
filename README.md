@@ -30,7 +30,7 @@ ipdoc/
 │   ├── styles.css      # CSS styles
 │   ├── index.html      # HTML file served by app.js and server.js (frontend)
 │   └── app.js          # Web application logic
-├── ips.json            # Persistent data storage
+├── ips.json            # Data storage
 ├── server.js           # Express server
 ├── package.json        # Project configuration and dependencies
 └── package-lock.json   # Dependency lock file
