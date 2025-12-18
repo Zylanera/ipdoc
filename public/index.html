@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IP-Doku</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h2 style="margin:0;">IP-Dokumentation (192.168.0.1–255)</h2>
+    <span class="meta" id="updatedAt"></span>
+  </header>
+
+  <div class="toolbar">
+    <input id="q" type="search" placeholder="Suche IP, Maschine oder Service…" />
+    <label class="pill"><input id="onlyFree" type="checkbox" /> nur frei</label>
+    <label class="pill"><input id="onlyUsed" type="checkbox" /> nur belegt</label>
+    <button id="saveBtn">Speichern → ips.json</button>
+    <button id="downloadBtn">Download JSON</button>
+    <span class="meta" id="status"></span>
+  </div>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 180px;">IP</th>
+          <th style="width: 220px;">Device</th>
+          <th>Service</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
